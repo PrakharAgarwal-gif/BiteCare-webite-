@@ -2,6 +2,8 @@
 
 A Smart India Hackathon (SIH) 2025 frontend web application providing accessible, multilingual health-query chat support in English, Hindi, Odia, and Bengali.
 
+🌐 **Live Demo:** [bite-care-webite.vercel.app](https://bite-care-webite.vercel.app)
+
 ---
 
 ## Overview
